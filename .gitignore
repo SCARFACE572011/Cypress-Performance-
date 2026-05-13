@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.npm
+.yarn
+
+# Next.js
+website/.next/
+website/out/
+website/.vercel/
+website/next-env.d.ts
+
+# Environment variables — never commit
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.production.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Data outputs (scraped data — can be large)
+data/*.json
+data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Claude internal
+.claude/session.log
+.claude/plans/
